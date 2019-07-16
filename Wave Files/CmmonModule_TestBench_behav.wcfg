@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="CmmonModule_TestBench_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="CmmonModule_TestBench" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="1333671159911fs"></ZoomStartTime>
+      <ZoomEndTime time="1334273195176fs"></ZoomEndTime>
+      <Cursor1Time time="1334001900000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="351"></NameColumnWidth>
+      <ValueColumnWidth column_width="130"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/A_SerDat_from_165" type="logic">
+      <obj_property name="ElementShortName">A_SerDat_from_165</obj_property>
+      <obj_property name="ObjectShortName">A_SerDat_from_165</obj_property>
+      <obj_property name="CustomSignalColor">#A0A0A4</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Capture_and_ShiftIn_Cmd_pulse" type="logic">
+      <obj_property name="ElementShortName">Capture_and_ShiftIn_Cmd_pulse</obj_property>
+      <obj_property name="ObjectShortName">Capture_and_ShiftIn_Cmd_pulse</obj_property>
+      <obj_property name="CustomSignalColor">#A0A0A4</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Shift_Clk_En" type="logic">
+      <obj_property name="ElementShortName">Shift_Clk_En</obj_property>
+      <obj_property name="ObjectShortName">Shift_Clk_En</obj_property>
+      <obj_property name="CustomSignalColor">#A0A0A4</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Clk" type="logic">
+      <obj_property name="ElementShortName">Clk</obj_property>
+      <obj_property name="ObjectShortName">Clk</obj_property>
+      <obj_property name="CustomSignalColor">#A0A0A4</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/retimed_SerDat_from_165" type="logic">
+      <obj_property name="ElementShortName">retimed_SerDat_from_165</obj_property>
+      <obj_property name="ObjectShortName">retimed_SerDat_from_165</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Capture_and_ShiftIn_Cmd_hold" type="logic">
+      <obj_property name="ElementShortName">Capture_and_ShiftIn_Cmd_hold</obj_property>
+      <obj_property name="ObjectShortName">Capture_and_ShiftIn_Cmd_hold</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Capture_and_ShiftIn_Cmd_pulse_del1" type="logic">
+      <obj_property name="ElementShortName">Capture_and_ShiftIn_Cmd_pulse_del1</obj_property>
+      <obj_property name="ObjectShortName">Capture_and_ShiftIn_Cmd_pulse_del1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Capture_and_ShiftIn_Cmd_pulse_del2" type="logic">
+      <obj_property name="ElementShortName">Capture_and_ShiftIn_Cmd_pulse_del2</obj_property>
+      <obj_property name="ObjectShortName">Capture_and_ShiftIn_Cmd_pulse_del2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Ld_H_Shift_L_to_165" type="logic">
+      <obj_property name="ElementShortName">Ld_H_Shift_L_to_165</obj_property>
+      <obj_property name="ObjectShortName">Ld_H_Shift_L_to_165</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Shift_En" type="logic">
+      <obj_property name="ElementShortName">Shift_En</obj_property>
+      <obj_property name="ObjectShortName">Shift_En</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Shift_En_Count" type="array">
+      <obj_property name="ElementShortName">Shift_En_Count[3:0]</obj_property>
+      <obj_property name="ObjectShortName">Shift_En_Count[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/SerClk_165_Out" type="logic">
+      <obj_property name="ElementShortName">SerClk_165_Out</obj_property>
+      <obj_property name="ObjectShortName">SerClk_165_Out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/Shift_H_Ld_L_to_165" type="logic">
+      <obj_property name="ElementShortName">Shift_H_Ld_L_to_165</obj_property>
+      <obj_property name="ObjectShortName">Shift_H_Ld_L_to_165</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/CommonModule_Top/ShiftReg_from_165s/ParDat_from_165s" type="array">
+      <obj_property name="ElementShortName">ParDat_from_165s[7:0]</obj_property>
+      <obj_property name="ObjectShortName">ParDat_from_165s[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider133">
+      <obj_property name="label">Ext 165</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/sres" type="logic">
+      <obj_property name="ElementShortName">sres</obj_property>
+      <obj_property name="ObjectShortName">sres</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/ld_en" type="logic">
+      <obj_property name="ElementShortName">ld_en</obj_property>
+      <obj_property name="ObjectShortName">ld_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/D" type="array">
+      <obj_property name="ElementShortName">D[7:0]</obj_property>
+      <obj_property name="ObjectShortName">D[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/shift_en" type="logic">
+      <obj_property name="ElementShortName">shift_en</obj_property>
+      <obj_property name="ObjectShortName">shift_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/Ser_In" type="logic">
+      <obj_property name="ElementShortName">Ser_In</obj_property>
+      <obj_property name="ObjectShortName">Ser_In</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/Q" type="array">
+      <obj_property name="ElementShortName">Q[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/MSB_Out" type="logic">
+      <obj_property name="ElementShortName">MSB_Out</obj_property>
+      <obj_property name="ObjectShortName">MSB_Out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CmmonModule_TestBench/ShiftReg_Variable_Length/LSB_Out" type="logic">
+      <obj_property name="ElementShortName">LSB_Out</obj_property>
+      <obj_property name="ObjectShortName">LSB_Out</obj_property>
+   </wvobject>
+</wave_config>

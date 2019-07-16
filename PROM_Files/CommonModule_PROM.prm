@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               16M
+Start Address      0x00000000
+End Address        0x00FFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x000838DB    Jul 16 00:11:34 2019    C:/Development/Work_Xilinx/CommonModule/CommonModule.runs/impl_2/CommonModule_Top.bit
