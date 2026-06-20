@@ -1,0 +1,18 @@
+# Backup files
+*.bak
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Vivado build outputs (bitstreams, programming files)
+*.mcs
+*.prm
+*.bit
+*.bin
+
+# Vivado project files (generated, not source)
+*.xpr
+*.jou
+*.log
+*.str

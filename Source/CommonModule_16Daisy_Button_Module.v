@@ -1,15 +1,19 @@
 //======================================================================================================
 
-module CommonModule_Button_Module	
+module CommonModule_16Daisy_Button_Module	
 (
 	HW_Simulator_in_Use,
-	A_Button_ShiftDat,
+	A_Test_Button_ShiftDat,
 	X_One_Millisec_pulse,
 	X_Time_Base_48k_pulse,
-	X_512x96k_1024x48k_Clk,
+	X_512xClk,
 
 	X_Button_Sh_H_Ld_L,
 	X_Button_Shift_Clk,
+	X_Button_0_Debounce,
+	X_Button_1_Debounce,
+	X_Button_2_Debounce,
+	X_Button_3_Debounce,
 	X_Button_0_Pressed_pulse,
 	X_Button_1_Pressed_pulse,
 	X_Button_2_Pressed_pulse,
@@ -17,13 +21,17 @@ module CommonModule_Button_Module
 );    
 
 	input			HW_Simulator_in_Use;
-	input			A_Button_ShiftDat;
+	input			A_Test_Button_ShiftDat;
 	input			X_One_Millisec_pulse;
 	input			X_Time_Base_48k_pulse;
-	input			X_512x96k_1024x48k_Clk;
+	input			X_512xClk;
 
     output          X_Button_Sh_H_Ld_L;
     output          X_Button_Shift_Clk;
+    output          X_Button_0_Debounce;
+    output          X_Button_1_Debounce;
+    output          X_Button_2_Debounce;
+    output          X_Button_3_Debounce;
     output          X_Button_0_Pressed_pulse;
     output          X_Button_1_Pressed_pulse;
     output          X_Button_2_Pressed_pulse;
@@ -32,17 +40,21 @@ module CommonModule_Button_Module
 //	Template:
     //------------------------------------------------------------------------------------
 /*
-	CommonModule_Button_Module
-	CommonModule_Button_Module
+	CommonModule_16Daisy_Button_Module
+	CommonModule_16Daisy_Button_Module
 	(
 		.HW_Simulator_in_Use				(HW_Simulator_in_Use),
-	    .A_Button_ShiftDat					(A_Button_ShiftDat),
+	    .A_Test_Button_ShiftDat				(A_Test_Button_ShiftDat),
 	    .X_One_Millisec_pulse				(X_One_Millisec_pulse),
 	    .X_Time_Base_48k_pulse				(X_Time_Base_48k_pulse),
-		.X_512x96k_1024x48k_Clk				(X_512x96k_1024x48k_Clk),	
+		.X_512xClk							(X_512xClk),	
 
 		.X_Button_Sh_H_Ld_L					(X_Button_Sh_H_Ld_L),	
 		.X_Button_Shift_Clk					(X_Button_Shift_Clk),	
+		.X_Button_0_Debounce				(X_Button_0_Debounce),	
+		.X_Button_1_Debounce				(X_Button_1_Debounce),	
+		.X_Button_2_Debounce				(X_Button_2_Debounce),	
+		.X_Button_3_Debounce				(X_Button_3_Debounce),	
 		.X_Button_0_Pressed_pulse			(X_Button_0_Pressed_pulse),	
 		.X_Button_1_Pressed_pulse			(X_Button_1_Pressed_pulse),	
 		.X_Button_2_Pressed_pulse			(X_Button_2_Pressed_pulse),	
@@ -114,10 +126,10 @@ module CommonModule_Button_Module
 	ShiftReg_from_165s						#(8) 
 	ShiftReg_from_165s 
 	(
-	    .A_SerDat_from_165					(A_Button_ShiftDat),
+	    .A_SerDat_from_165					(A_Test_Button_ShiftDat),
 	    .Capture_and_ShiftIn_Cmd_pulse		(X_One_Millisec_pulse),
-	    .Shift_Clk_En						(X_Time_Base_48k_pulse),
-		.Clk								(X_512x96k_1024x48k_Clk),	
+	    .Shift_Clk_En_pulses				(X_Time_Base_48k_pulse),
+		.Clk								(X_512xClk),	
 
 		.ParDat_from_165s					(
 												{	// This is the order in the actual layout:
@@ -141,7 +153,7 @@ module CommonModule_Button_Module
 		.HW_Use_TEST_Time_Constants			(HW_Simulator_in_Use),		
 	    .A_Button_H							(X_Test_Button_0),
 	    .X_One_Millisec_pulse				(X_One_Millisec_pulse),
-		.X_Clock							(X_512x96k_1024x48k_Clk),
+		.X_Clock							(X_512xClk),
 	    
 		.X_Button_Debounce					(X_Button_0_Debounce),				
 		.X_Debounced_Button_Pressed_pulse	(X_Button_0_Pressed_pulse),				
@@ -157,7 +169,7 @@ module CommonModule_Button_Module
 		.HW_Use_TEST_Time_Constants			(HW_Simulator_in_Use),		
 	    .A_Button_H							(X_Test_Button_1),
 	    .X_One_Millisec_pulse				(X_One_Millisec_pulse),
-		.X_Clock							(X_512x96k_1024x48k_Clk),
+		.X_Clock							(X_512xClk),
 	    
 		.X_Button_Debounce					(X_Button_1_Debounce),				
 		.X_Debounced_Button_Pressed_pulse	(X_Button_1_Pressed_pulse),				
@@ -173,7 +185,7 @@ module CommonModule_Button_Module
 		.HW_Use_TEST_Time_Constants			(HW_Simulator_in_Use),		
 	    .A_Button_H							(X_Test_Button_2),
 	    .X_One_Millisec_pulse				(X_One_Millisec_pulse),
-		.X_Clock							(X_512x96k_1024x48k_Clk),
+		.X_Clock							(X_512xClk),
 	    
 		.X_Button_Debounce					(X_Button_2_Debounce),				
 		.X_Debounced_Button_Pressed_pulse	(X_Button_2_Pressed_pulse),				
@@ -189,7 +201,7 @@ module CommonModule_Button_Module
 		.HW_Use_TEST_Time_Constants			(HW_Simulator_in_Use),		
 	    .A_Button_H							(X_Test_Button_3),
 	    .X_One_Millisec_pulse				(X_One_Millisec_pulse),
-		.X_Clock							(X_512x96k_1024x48k_Clk),
+		.X_Clock							(X_512xClk),
 	    
 		.X_Button_Debounce					(X_Button_3_Debounce),				
 		.X_Debounced_Button_Pressed_pulse	(X_Button_3_Pressed_pulse),				
